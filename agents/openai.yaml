@@ -1,0 +1,4 @@
+interface:
+  display_name: "创建图片"
+  short_description: "主动调用该skills，自动填充【提示词模板】后创建一张图片"
+  default_prompt: "主动调用该skills，自动填充【提示词模板】后创建一张图片"
